@@ -1,0 +1,212 @@
+
+body {
+    background-color: #cccccc;
+    margin: 0;
+}
+
+
+/*top of the website*/
+
+.top {
+    background-color: #283EBF;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+}
+
+
+/* main layout of everything */
+
+.layout {
+    display: flex;
+    gap: 20px;
+    margin: 30px;
+}
+
+
+/* the html and css sections/boxes */
+
+.main_part {
+    flex: 3;
+}
+
+.div1 {
+    min-height: 300px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #e6e6e6;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+.div2 {
+    min-height: 300px;
+    padding: 20px;
+    background-color: #e6e6e6;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+
+/* example images */
+
+/*make sure :not is there otherwise the logos get massive*/
+.div1 img:not(.logopos), .div2 img:not(.logopos) {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/*seperate class for the logos kept messing with the div1 and 2 class*/
+.logopos {
+    width: 155px;
+    height: auto;
+    float: right;
+}
+
+/* quicklinks */
+/*DONT TOUCH THIS IDK WHAT BREAKS OR MAKES IT WORK ANYMORE DO NOT TOUCH GOT A MIND OF ITS OWN*/
+.quicklinks {
+    flex: 1;
+    padding: 20px;
+    background-color: #e6e6e6;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    height: fit-content;
+}
+
+/* quicklink colours */
+
+.quicklinks a {
+    color: #073763;
+}
+
+.div3 {
+    min-height: 300px;
+    padding: 20px;
+    margin: 30px;
+    background-color: #e6e6e6;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+.bottom {
+    background-color: #283EBF;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/*top left website logo*/
+.toplogo {
+    width: 145px;
+    height: auto;
+    float: left;
+}
+
+/* nav bar */
+.navbar {
+    background-color: #172778;
+    padding: 15px;
+    text-align: center;
+}
+
+/* nav links */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+/* hovering over a link */
+.navbar a:hover {
+    background-color: #5268d6;
+}
+
+/*the css examples part*/
+.div4 {
+    min-height: 300px;
+    padding: 20px;
+    margin: 30px;
+    background-color: #e6e6e6;
+    color: #000000;
+    box-sizing: border-box;
+}
+
+/* the div 4 css selectors stuff */
+
+/* element selector */
+h3 {
+    color: #283EBF;
+}
+
+/* the class selector */
+.exampleclass {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+/* ID Selector */
+#exampleid {
+    color: red;
+    font-size: 20px;
+}
+
+/* font and text customization */
+
+.font1 {
+    font-family: Calibri;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.text1 {
+    text-align: left;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+/* the css border*/
+
+.border1{
+    border: 2px solid #283EBF;
+    padding: 10px;
+}
+
+/* the styling for the list */
+
+.list1 {
+    list-style-type: square;
+    color: darkred;
+}
+
+/* hyperlinks status of visted etc */
+
+.linktst:link {
+    color: blue;
+}
+
+.linktst:visited {
+    color: purple;
+}
+
+.linktst:hover {
+    color: red;
+}
+
+.linktst:active {
+    color: green;
+}
+
+/* css positioning */
+
+.positioning {
+    position: relative;
+    left: 10px;
+}
