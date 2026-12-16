@@ -67,7 +67,7 @@ body {
 }
 
 /* quicklinks */
-/*DONT TOUCH THIS IDK WHAT BREAKS OR MAKES IT WORK ANYMORE DO NOT TOUCH GOT A MIND OF ITS OWN*/
+/*honestly got no clue why it breaks if i add or remove anything got a mind of its own atp*/
 .quicklinks {
     flex: 1;
     padding: 20px;
